@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#111016">
 <meta name="description" content="MotionTale — локальная студия для кинематографичных вертикальных мультфильмов и сюжетных серий, в которых следующую сцену выбирают зрители.">
-<title>MotionTale 2.0 — Cartoon Studio</title>
+<title>MotionTale 2.3.0 — Cartoon Studio</title>
 <style>
 :root{color-scheme:dark;--bg:#111016;--panel:#1a1820;--panel2:#211e27;--line:#39333d;--white:#f7f1e8;--muted:#b3a9a0;--amber:#e6a45e;--gold:#ffca83;--rust:#a95037;--green:#80947a;--blue:#8ba1bc}
 *{box-sizing:border-box}
@@ -82,7 +82,7 @@ footer{border-top:1px solid #ffffff1a;margin-top:60px;padding-top:20px;display:f
   <div>
     <div class="kicker">LOCAL-FIRST · VERTICAL STORIES · 9:16</div>
     <h1>Не просто мультики.<br><span>Истории, которые выбирают.</span></h1>
-    <p class="lead">Создавай короткие кинематографичные анимации для Shorts, TikTok и Reels. Зрители голосуют за продолжение в комментариях — а следующий эпизод развивается по их выбору.</p>
+    <p class="lead">Вставь сценарий — студия выделит персонажей, закрепит их внешность, создаст разные интерьеры и окружающий мир с предметами, а затем соберёт вертикальный мультфильм. Зрители голосуют за продолжение в комментариях, а следующий эпизод развивается по их выбору.</p>
     <div class="actions">
       <a class="btn primary" href="cartoon-studio.zip">↓ Скачать MotionTale 2.0</a>
       <a class="btn secondary" href="https://github.com/laimonret/abuzin.github.io">Исходный код ↗</a>
@@ -101,13 +101,13 @@ footer{border-top:1px solid #ffffff1a;margin-top:60px;padding-top:20px;display:f
 <section class="section" id="format">
   <div class="section-head">
     <div class="kicker">01 / VISUAL LANGUAGE</div>
-    <h2>Киношная подача, а не набор статичных картинок</h2>
-    <p>Тёплый тёмный свет, повторяющийся ведущий, редакционные заголовки, карточки и телефонные интерфейсы. Камера двигается внутри сцены, переходы связывают кадры, а субтитры остаются читаемыми на вертикальном экране.</p>
+    <h2>Персонажи, интерьеры и реквизит — прямо из сценария</h2>
+    <p>Студия анализирует каждую сцену и собирает «библию мира»: постоянных героев с разной внешностью, соответствующие интерьер и окружающий мир, а также предметы, которые действительно упоминаются в действии. Персонажи сохраняют свои цвета и одежду от сцены к сцене.</p>
   </div>
   <div class="grid">
-    <article class="card"><div class="num">01 — CHARACTER</div><h3>Постоянный ведущий</h3><p>Фирменный рассказчик в очках и зелёной клетчатой куртке — визуальная точка узнавания серий.</p></article>
-    <article class="card"><div class="num">02 — CAMERA</div><h3>Движение и ритм</h3><p>Плавный zoom/pan, затемнения и отдельные графические сцены делают ролик динамичнее.</p></article>
-    <article class="card"><div class="num">03 — GRAPHICS</div><h3>Титры и инфографика</h3><p>Крупные заголовки, интерфейсы, карточки и подписи встроены в структуру сцен.</p></article>
+    <article class="card"><div class="num">01 — CAST</div><h3>Персонажи из сценария</h3><p>Маша, Барсик, Тико и другие герои получают собственный образ: вид, цвет, одежду, причёску и аксессуары. В каждом кадре остаются только нужные персонажи.</p></article>
+    <article class="card"><div class="num">02 — WORLD</div><h3>23 локации и окружение</h3><p>Кухня, лес, спальня, город, пляж, пещера и другие места имеют собственные декорации, мебель, архитектуру и детали окружения.</p></article>
+    <article class="card"><div class="num">03 — PROPS</div><h3>Предметы по действию</h3><p>Ключи, карты, письма, книги, телефоны и другие предметы появляются в тех сценах, где они нужны. Открытое окно или дверь меняют сам рисунок окружения.</p></article>
   </div>
 </section>
 
@@ -154,7 +154,7 @@ footer{border-top:1px solid #ffffff1a;margin-top:60px;padding-top:20px;display:f
       <ol><li>Python 3.10 или новее.</li><li>Интернет при первой установке зависимостей.</li><li>Интернет для Edge TTS; при сбое будет попытка локального голоса.</li><li>Ollama — опционально, для локальной языковой модели.</li></ol>
     </div>
   </div>
-  <div class="notice"><b>Честно о возможностях:</b> рендер, графика, музыка, субтитры и хранение историй выполняются локально. Это процедурная 2D-анимация с редакционными сценами, не diffusion text-to-video. Импорт комментариев пока ручной: автоматическое подключение к TikTok/YouTube/Instagram требует официального API и разрешений. Автопубликации пока нет.</div>
+  <div class="notice"><b>Честно о возможностях:</b> рендер, графика, музыка, субтитры и хранение историй выполняются локально. Это бесплатная процедурная 2D-анимация: персонажи, декорации и реквизит рисуются локально по структурированному плану ассетов. Это пока не diffusion/text-to-video и не генерация уникальных растровых изображений. Импорт комментариев пока ручной: автоматическое подключение к TikTok/YouTube/Instagram требует официального API и разрешений. Автопубликации пока нет.</div>
   <div class="actions"><a class="btn primary" href="cartoon-studio.zip">↓ Скачать приложение</a><a class="btn secondary" href="README.md">Читать полную инструкцию ↗</a></div>
 </section>
 <footer><span>MIT LICENSE</span><span>MOTIONTALE CARTOON STUDIO 2.0</span><span>LOCAL SERVER · 127.0.0.1</span></footer>
