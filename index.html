@@ -1,11 +1,163 @@
 <!doctype html>
-<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0b0b17"><title>MotionTale — Cartoon Studio</title>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#111016">
+<meta name="description" content="MotionTale — локальная студия для кинематографичных вертикальных мультфильмов и сюжетных серий, в которых следующую сцену выбирают зрители.">
+<title>MotionTale 2.0 — Cartoon Studio</title>
 <style>
-:root{color-scheme:dark;--bg:#0b0b17;--panel:#151525;--stroke:#303047;--text:#f4f3fa;--muted:#a19fb6;--purple:#aa81ff;--pink:#f044b6;--cyan:#39d6ee}*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 75% 4%,#39265f 0,transparent 36%),var(--bg);color:var(--text);font:16px/1.6 system-ui,Segoe UI,sans-serif}.wrap{max-width:980px;margin:auto;padding:30px 22px 65px}.top{display:flex;align-items:center;gap:12px;border-bottom:1px solid #ffffff18;padding:8px 0 22px}.mark{width:42px;height:42px;border-radius:13px;border:1px solid #8565bd;display:grid;place-items:center;background:linear-gradient(145deg,#2c2051,#17172a);font-size:23px;color:var(--pink)}.brand{font-weight:850;letter-spacing:.18em;font-size:13px}.sub{color:#9993b5;font-size:10px;letter-spacing:.2em}.hero{padding:75px 0 42px;max-width:720px}.kicker{color:#c4aaff;font-size:11px;letter-spacing:.2em;font-family:monospace}.hero h1{font-size:clamp(38px,7vw,68px);line-height:1.04;letter-spacing:-.06em;margin:15px 0 20px}.hero h1 em{font-style:normal;color:var(--pink)}.hero p{color:#bab8cc;max-width:600px;font-size:17px}.buttons{display:flex;flex-wrap:wrap;gap:12px;margin-top:27px}.btn{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;padding:13px 20px;border-radius:11px;font-size:13px;font-weight:800}.primary{background:linear-gradient(100deg,#a67bfa,#e642ae);color:white;box-shadow:0 10px 32px #a64fe333}.secondary{border:1px solid #59516f;color:#ddd5f7;background:#19192b}.preview{display:grid;grid-template-columns:250px 1fr;gap:22px;align-items:center;padding:22px;background:#141421;border:1px solid var(--stroke);border-radius:20px}.art{height:390px;border-radius:17px;background:radial-gradient(circle at 70% 22%,#a945ab 0 13%,transparent 14%),radial-gradient(circle at 49% 80%,#2d2448 0 33%,transparent 34%),linear-gradient(#0b081d,#30254b);position:relative;overflow:hidden;border:5px solid #2e2d45}.planet{position:absolute;top:76px;right:35px;width:98px;height:98px;border-radius:50%;background:#a946ac;border:3px solid #f044b6}.planet:after{content:'';position:absolute;top:42px;left:-42px;width:180px;height:25px;border:2px solid #39d6ee;border-radius:50%}.alien,.robot{position:absolute;bottom:40px;width:70px;height:140px}.alien{left:36px}.alien:before{content:'';position:absolute;top:0;left:2px;width:65px;height:65px;background:#aa81ff;border:4px solid #111225;border-radius:50%}.alien:after{content:'◉  ◉';position:absolute;top:22px;left:13px;color:white;font-size:14px}.body{position:absolute;top:68px;left:8px;width:55px;height:70px;background:#ffd36e;border:4px solid #111225;border-radius:15px}.robot{right:33px}.robot:before{content:'••';position:absolute;top:5px;left:2px;width:65px;height:56px;background:#d2dce8;border:4px solid #111225;border-radius:14px;color:#39d6ee;font-size:20px;text-align:center;padding-top:8px}.robot:after{content:'';position:absolute;top:68px;left:8px;width:55px;height:68px;background:#d2dce8;border:4px solid #111225;border-radius:13px}.details h2{margin:0 0 12px;font-size:24px}.details p{color:var(--muted);font-size:14px}.features{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:18px}.feature{padding:14px;border:1px solid #2d2c43;border-radius:12px;background:#11111e;font-size:12px;color:#d9d6e8}.feature b{display:block;color:#f3eefe;margin-bottom:3px}.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:13px;margin:32px 0}.step{padding:18px;background:#151525;border:1px solid var(--stroke);border-radius:14px}.step small{color:#aa8bea;font-family:monospace}.step b{display:block;margin:7px 0}.step span{font-size:12px;color:var(--muted)}.note{padding:16px 18px;border-left:3px solid var(--cyan);background:#121c25;color:#b9c9d4;font-size:12px;border-radius:0 10px 10px 0;margin-top:24px}footer{margin-top:48px;color:#66657b;font:10px monospace;letter-spacing:.1em;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}@media(max-width:650px){.preview{grid-template-columns:1fr}.art{height:350px}.steps,.features{grid-template-columns:1fr}.hero{padding-top:48px}}
-</style></head>
-<body><div class="wrap"><header class="top"><div class="mark">✦</div><div><div class="brand">MOTIONTALE</div><div class="sub">CARTOON STUDIO · LOCAL-FIRST</div></div></header>
-<section class="hero"><div class="kicker">FREE LOCAL CARTOON MAKER · VERTICAL 9:16</div><h1>От сценария<br>до <em>мультфильма.</em></h1><p>Создавай оригинальные 2D-мультики для Shorts, TikTok и Reels. Генерация сцен, субтитры, редактирование и сборка MP4 — в одной локальной студии.</p><div class="buttons"><a class="btn primary" href="cartoon-studio.zip">Скачать приложение ↓</a><a class="btn secondary" href="https://github.com/laimonret/abuzin.github.io">Исходный код на GitHub ↗</a></div></section>
-<section class="preview"><div class="art"><div class="planet"></div><div class="alien"><div class="body"></div></div><div class="robot"></div></div><div class="details"><div class="kicker">BUILT FOR SHORT STORIES</div><h2>Истории, которые продолжаются</h2><p>Визуальный движок создан в оригинальном плоском 2D-стиле с космическим фоном и яркими персонажами — по настроению приложенного референса.</p><div class="features"><div class="feature"><b>Автосубтитры</b>Тайминг, правка и SRT</div><div class="feature"><b>Ручной монтаж</b>Сцены, текст, длительность</div><div class="feature"><b>Продолжение серий</b>Локальная память истории</div><div class="feature"><b>Без платных API</b>Локальный рендер и Ollama</div></div></div></section>
-<section class="steps"><div class="step"><small>01 / INPUT</small><b>Вставь идею</b><span>Напиши тему или добавь свой сценарий.</span></div><div class="step"><small>02 / CREATE</small><b>Одна кнопка</b><span>Студия создаст сцены, озвучку и субтитры.</span></div><div class="step"><small>03 / EXPORT</small><b>Скачай MP4</b><span>Исправь детали и экспортируй видео 9:16.</span></div></section>
-<div class="note"><b>Важно:</b> монтаж и субтитры работают локально. Голос по умолчанию использует бесплатный Edge TTS через интернет без API-ключа; локальная озвучка доступна, когда в системе установлен подходящий голос. Это процедурная 2D-анимация, а не diffusion-видео и не автозагрузка в соцсети.</div>
-<footer><span>MIT LICENSE</span><span>PYTHON 3.10+</span><span>RUN: START.BAT / START.COMMAND</span></footer></div></body></html>
+:root{color-scheme:dark;--bg:#111016;--panel:#1a1820;--panel2:#211e27;--line:#39333d;--white:#f7f1e8;--muted:#b3a9a0;--amber:#e6a45e;--gold:#ffca83;--rust:#a95037;--green:#80947a;--blue:#8ba1bc}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(ellipse at 82% 4%,#463024 0,transparent 36%),radial-gradient(ellipse at 12% 43%,#282232 0,transparent 34%),var(--bg);color:var(--white);font:16px/1.6 Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif}
+a{color:inherit}
+.wrap{max-width:1120px;margin:auto;padding:28px 26px 72px}
+header{height:56px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #ffffff20;padding-bottom:20px}
+.logo{display:flex;align-items:center;gap:12px}.mark{width:37px;height:37px;border:1px solid #b67d50;border-radius:11px;display:grid;place-items:center;background:linear-gradient(145deg,#573c30,#1b171b);color:var(--gold);font-size:21px}
+.word{font-weight:850;font-size:13px;letter-spacing:.24em}.tag{font:10px ui-monospace,monospace;color:#a89c95;letter-spacing:.16em}
+nav{display:flex;gap:22px;font-size:12px;color:#c6bbb1}nav a{text-decoration:none}nav a:hover{color:var(--gold)}
+.hero{display:grid;grid-template-columns:1.04fr .96fr;gap:52px;align-items:center;padding:80px 0 64px}
+.kicker{font:11px ui-monospace,monospace;color:var(--gold);letter-spacing:.19em;text-transform:uppercase}
+h1{font-size:clamp(42px,6.5vw,76px);line-height:.99;letter-spacing:-.06em;margin:19px 0 24px;font-weight:840}
+h1 span{color:var(--amber);font-family:Georgia,serif;font-weight:500;font-style:italic;letter-spacing:-.055em}
+.lead{font-size:17px;line-height:1.75;color:#c6bbb1;max-width:580px}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;text-decoration:none;padding:14px 19px;border-radius:9px;font-size:13px;font-weight:800;transition:transform .18s ease,filter .18s ease}
+.btn:hover{transform:translateY(-2px);filter:brightness(1.09)}
+.primary{background:linear-gradient(110deg,#c7794e,#e5a65f);color:#1d1410;box-shadow:0 12px 35px #c46c3a2a}
+.secondary{background:#211d25;border:1px solid #50444b;color:#eee2d5}
+.smallprint{margin-top:16px;font-size:11px;color:#91877f}
+.poster{position:relative;min-height:500px;overflow:hidden;border:1px solid #63504a;border-radius:18px;background:linear-gradient(155deg,#30232a 0%,#1a1721 52%,#111016 100%);box-shadow:0 28px 90px #0008}
+.poster:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 75% 22%,#e09a57a6 0 2px,transparent 4px),radial-gradient(circle at 32% 17%,#f6c88a88 0 2px,transparent 4px),radial-gradient(circle at 17% 48%,#e6b77877 0 1px,transparent 4px),radial-gradient(circle at 84% 61%,#e6b77877 0 2px,transparent 4px),radial-gradient(circle at 50% 70%,#db935f66 0 1px,transparent 4px),radial-gradient(ellipse at 68% 32%,#8d4e3377,transparent 42%);opacity:.9}
+.poster-label{position:absolute;top:24px;left:25px;z-index:4;font:10px ui-monospace,monospace;letter-spacing:.18em;color:#d9b795}
+.sun{position:absolute;width:210px;height:210px;border-radius:50%;right:48px;top:60px;background:radial-gradient(circle at 35% 35%,#d89b69,#814833 60%,#38252b 100%);box-shadow:0 0 70px #c47b4860}
+.city{position:absolute;bottom:0;left:0;right:0;height:150px;background:linear-gradient(transparent,#13121a 45%);clip-path:polygon(0 60%,8% 60%,8% 43%,18% 43%,18% 70%,30% 70%,30% 30%,38% 30%,38% 53%,49% 53%,49% 16%,59% 16%,59% 66%,68% 66%,68% 41%,79% 41%,79% 60%,91% 60%,91% 28%,100% 28%,100% 100%,0 100%)}
+.person{position:absolute;bottom:62px;left:50%;transform:translateX(-50%);width:190px;height:300px;z-index:3}
+.head{position:absolute;left:43px;top:4px;width:108px;height:125px;border-radius:48% 48% 43% 43%;background:linear-gradient(145deg,#d9a77d,#9d684e);border:4px solid #17141a}
+.hair{position:absolute;left:39px;top:-2px;width:119px;height:51px;border-radius:65% 45% 25% 35%;background:#27202a;transform:rotate(-5deg);z-index:2}
+.glasses{position:absolute;left:57px;top:57px;z-index:4;width:81px;height:28px;border-top:4px solid #17141a;display:flex;justify-content:space-between}
+.glasses:before,.glasses:after{content:"";width:34px;height:25px;border:3px solid #17141a;border-radius:7px;background:#d3d3cc55}
+.neck{position:absolute;top:116px;left:83px;width:27px;height:39px;background:#bd8467;border:3px solid #17141a}
+.jacket{position:absolute;top:145px;left:21px;width:150px;height:149px;background:linear-gradient(100deg,#667c66,#435a4e);border:4px solid #17141a;border-radius:32px 32px 10px 10px;overflow:hidden}
+.jacket:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,transparent 0 18px,#d2b37b 19px 21px,transparent 22px 40px),repeating-linear-gradient(0deg,transparent 0 17px,#1c2927 18px 21px,transparent 22px 42px);opacity:.8}
+.jacket:after{content:"";position:absolute;top:0;bottom:0;left:73px;width:4px;background:#202927}
+.arm{position:absolute;top:170px;width:34px;height:136px;border-radius:24px;background:#4f6b57;border:4px solid #17141a}
+.arm.left{left:4px;transform:rotate(13deg)}.arm.right{right:4px;transform:rotate(-17deg)}
+.caption-card{position:absolute;right:21px;bottom:27px;z-index:5;width:185px;padding:12px 13px;border:1px solid #a87b56;border-radius:10px;background:#211d22eF;box-shadow:0 10px 35px #0007}
+.caption-card small{display:block;color:var(--gold);font:9px ui-monospace,monospace;letter-spacing:.16em}
+.caption-card b{display:block;margin-top:4px;font-size:14px;line-height:1.25}
+.section{padding:42px 0 22px}.section-head{max-width:700px;margin-bottom:24px}
+h2{font-size:clamp(27px,4vw,40px);line-height:1.12;letter-spacing:-.035em;margin:12px 0}
+.section-head p{color:var(--muted);max-width:650px;margin:12px 0}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.card{background:linear-gradient(150deg,#24202a,#17151d);border:1px solid var(--line);border-radius:13px;padding:20px;min-height:174px}
+.card .num{font:10px ui-monospace,monospace;color:var(--amber);letter-spacing:.14em}
+.card h3{margin:12px 0 7px;font-size:17px}.card p{margin:0;color:var(--muted);font-size:13px;line-height:1.7}
+.flow{display:grid;grid-template-columns:repeat(4,1fr);gap:9px;align-items:stretch;margin-top:25px}
+.flow-step{position:relative;padding:16px;border:1px solid #4b3b38;border-radius:12px;background:#1a171f}
+.flow-step:not(:last-child):after{content:"›";position:absolute;right:-11px;top:36px;color:var(--gold);font-size:25px;z-index:2}
+.flow-step small{color:var(--amber);font:10px ui-monospace,monospace}
+.flow-step b{display:block;margin:8px 0 4px;font-size:14px}.flow-step span{color:var(--muted);font-size:12px}
+.install{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:stretch;margin-top:24px}
+.install-card{border:1px solid var(--line);border-radius:14px;padding:22px;background:#1a1820}
+.install-card h3{margin:0 0 15px}.install-card ol{margin:0;padding-left:20px;color:#c8bfb6;font-size:13px}.install-card li{padding:5px 0}
+.notice{border-left:3px solid var(--amber);background:#30241f;padding:14px 17px;border-radius:0 9px 9px 0;color:#d2c1b4;font-size:12px;margin-top:20px}
+footer{border-top:1px solid #ffffff1a;margin-top:60px;padding-top:20px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;color:#857b75;font:10px ui-monospace,monospace;letter-spacing:.12em}
+@media(max-width:850px){.hero{grid-template-columns:1fr;gap:32px;padding-top:58px}.poster{max-width:560px;width:100%;margin:auto}.grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:620px){.wrap{padding:18px 17px 48px}nav{display:none}.hero{padding:48px 0 34px}.poster{min-height:390px}.sun{width:150px;height:150px;right:28px}.person{transform:translateX(-50%) scale(.8);transform-origin:bottom center}.caption-card{right:12px;bottom:16px}.grid,.flow,.install{grid-template-columns:1fr}.flow-step:not(:last-child):after{content:"↓";right:18px;top:auto;bottom:-20px}.card{min-height:0}footer{margin-top:42px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <a class="logo" href="#" style="text-decoration:none">
+    <span class="mark">✦</span>
+    <span><span class="word">MOTIONTALE</span><br><span class="tag">CARTOON STUDIO · 2.0</span></span>
+  </a>
+  <nav><a href="#format">Формат</a><a href="#story">Интерактивный сюжет</a><a href="#factory">Контент-завод</a><a href="#start">Запуск</a></nav>
+</header>
+
+<section class="hero">
+  <div>
+    <div class="kicker">LOCAL-FIRST · VERTICAL STORIES · 9:16</div>
+    <h1>Не просто мультики.<br><span>Истории, которые выбирают.</span></h1>
+    <p class="lead">Создавай короткие кинематографичные анимации для Shorts, TikTok и Reels. Зрители голосуют за продолжение в комментариях — а следующий эпизод развивается по их выбору.</p>
+    <div class="actions">
+      <a class="btn primary" href="cartoon-studio.zip">↓ Скачать MotionTale 2.0</a>
+      <a class="btn secondary" href="https://github.com/laimonret/abuzin.github.io">Исходный код ↗</a>
+    </div>
+    <div class="smallprint">Бесплатное локальное приложение · Python 3.10+ · без платных AI API-ключей</div>
+  </div>
+  <div class="poster" aria-label="Иллюстрация героя-ведущего в зелёной куртке в кинематографичной сцене">
+    <div class="poster-label">MOTIONTALE ORIGINALS / 001</div>
+    <div class="sun"></div>
+    <div class="person"><div class="hair"></div><div class="head"></div><div class="glasses"></div><div class="neck"></div><div class="arm left"></div><div class="arm right"></div><div class="jacket"></div></div>
+    <div class="city"></div>
+    <div class="caption-card"><small>СЛЕДУЮЩИЙ ВЫБОР — ЗА ВАМИ</small><b>Что герой найдёт за закрытой дверью?</b></div>
+  </div>
+</section>
+
+<section class="section" id="format">
+  <div class="section-head">
+    <div class="kicker">01 / VISUAL LANGUAGE</div>
+    <h2>Киношная подача, а не набор статичных картинок</h2>
+    <p>Тёплый тёмный свет, повторяющийся ведущий, редакционные заголовки, карточки и телефонные интерфейсы. Камера двигается внутри сцены, переходы связывают кадры, а субтитры остаются читаемыми на вертикальном экране.</p>
+  </div>
+  <div class="grid">
+    <article class="card"><div class="num">01 — CHARACTER</div><h3>Постоянный ведущий</h3><p>Фирменный рассказчик в очках и зелёной клетчатой куртке — визуальная точка узнавания серий.</p></article>
+    <article class="card"><div class="num">02 — CAMERA</div><h3>Движение и ритм</h3><p>Плавный zoom/pan, затемнения и отдельные графические сцены делают ролик динамичнее.</p></article>
+    <article class="card"><div class="num">03 — GRAPHICS</div><h3>Титры и инфографика</h3><p>Крупные заголовки, интерфейсы, карточки и подписи встроены в структуру сцен.</p></article>
+  </div>
+</section>
+
+<section class="section" id="story">
+  <div class="section-head">
+    <div class="kicker">02 / COMMUNITY-DRIVEN STORY</div>
+    <h2>Комментарии становятся сценарием</h2>
+    <p>Каждый выпуск заканчивается тремя понятными вариантами развития истории. Зритель пишет цифру 1, 2 или 3 — автор переносит комментарии в студию, видит счёт и запускает продолжение по выбранной ветке.</p>
+  </div>
+  <div class="flow">
+    <div class="flow-step"><small>EPISODE</small><b>Новый ролик</b><span>История заканчивается интригой и тремя вариантами.</span></div>
+    <div class="flow-step"><small>COMMENTS</small><b>Голоса зрителей</b><span>Вставь комментарии, по одному на строку.</span></div>
+    <div class="flow-step"><small>VOTE</small><b>Выбери победителя</b><span>Студия считает однозначные голоса и показывает ничью.</span></div>
+    <div class="flow-step"><small>NEXT EPISODE</small><b>Продолжи историю</b><span>Сюжет следующего выпуска развивается по победившей ветке.</span></div>
+  </div>
+</section>
+
+<section class="section" id="factory">
+  <div class="section-head">
+    <div class="kicker">03 / PRODUCTION LINE</div>
+    <h2>Контент-завод в одном окне</h2>
+    <p>Создавай несколько выпусков за один запуск и веди каждую публикацию отдельно. Кампании голосования не смешиваются: комментарии привязаны к конкретному ролику.</p>
+  </div>
+  <div class="grid">
+    <article class="card"><div class="num">BATCH</div><h3>До пяти идей за раз</h3><p>Пакетная очередь создаёт ролики последовательно, чтобы не перегружать компьютер.</p></article>
+    <article class="card"><div class="num">EDIT</div><h3>Авто и ручная правка</h3><p>Редактируй реплики, субтитры, сцены, длительность и порядок до финального рендера.</p></article>
+    <article class="card"><div class="num">EXPORT</div><h3>MP4 + SRT</h3><p>Вертикальное видео H.264/AAC, вшитые субтитры и отдельный файл SRT для платформ.</p></article>
+  </div>
+</section>
+
+<section class="section" id="start">
+  <div class="section-head">
+    <div class="kicker">04 / GET STARTED</div>
+    <h2>Запуск по одному клику</h2>
+    <p>Студия работает на твоём компьютере. После первого запуска браузер откроет локальный редактор.</p>
+  </div>
+  <div class="install">
+    <div class="install-card">
+      <h3>Установка</h3>
+      <ol><li>Скачай ZIP и распакуй архив.</li><li>Открой папку <code>cartoon-studio</code>.</li><li>Windows: дважды нажми <code>START.bat</code>.</li><li>macOS: <code>START.command</code>. Linux: <code>./start.sh</code>.</li></ol>
+    </div>
+    <div class="install-card">
+      <h3>Что нужно</h3>
+      <ol><li>Python 3.10 или новее.</li><li>Интернет при первой установке зависимостей.</li><li>Интернет для Edge TTS; при сбое будет попытка локального голоса.</li><li>Ollama — опционально, для локальной языковой модели.</li></ol>
+    </div>
+  </div>
+  <div class="notice"><b>Честно о возможностях:</b> рендер, графика, музыка, субтитры и хранение историй выполняются локально. Это процедурная 2D-анимация с редакционными сценами, не diffusion text-to-video. Импорт комментариев пока ручной: автоматическое подключение к TikTok/YouTube/Instagram требует официального API и разрешений. Автопубликации пока нет.</div>
+  <div class="actions"><a class="btn primary" href="cartoon-studio.zip">↓ Скачать приложение</a><a class="btn secondary" href="README.md">Читать полную инструкцию ↗</a></div>
+</section>
+<footer><span>MIT LICENSE</span><span>MOTIONTALE CARTOON STUDIO 2.0</span><span>LOCAL SERVER · 127.0.0.1</span></footer>
+</div>
+</body>
+</html>
